@@ -67,7 +67,7 @@ def wrap(text, size, width):
 def svg(width, height, label, body):
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" '
-        f'height="{height}" role="img" aria-label="{escape(label)}">\n'
+        f'height="{height}" role="img" aria-label="{escape(label, {'"': '&quot;'})}">\n'
         f'<g font-family="{FONT}">\n{body}\n</g>\n</svg>\n'
     )
 
