@@ -21,50 +21,21 @@ Hi, I'm Jakub 👋 I'm a fullstack developer from Poland. I build products end t
 
 ## 🚀 Building now
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="assets/trainbase.webp" width="48" alt="">
-      <h3><a href="https://trainbase.net">Trainbase</a></h3>
-      <p>A marketplace for personal trainers and instructors in Poland, live on Android and iOS. Clients find, book and pay for sessions. Trainers get their schedule, clients and weekly payouts in one place.</p>
-      <p><sub>React Native · Expo · Hono · Cloudflare Workers · PostgreSQL</sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <img src="assets/bfa.webp" width="48" alt="">
-      <h3><a href="https://bfa.boats">BFA</a></h3>
-      <p>A knowledge base for anglers, starting in Poland. My "something BIG" project and still a work in progress.</p>
-      <p><sub>React Native · Expo · Fastify · PostgreSQL</sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <img src="assets/ff.svg" width="48" alt="">
-      <h3><a href="https://github.com/TrueJacobG/full-agentic-workflow-framework">Full Framework</a></h3>
-      <p>One portable workflow for AI coding agents: Claude Code, Codex, GitHub Copilot and Antigravity, with permissions and private notes kept separate on each machine.</p>
-      <p><sub>Python · Markdown · macOS</sub></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://trainbase.net"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/card-trainbase-narrow-dark.svg"><source media="(max-width: 700px)" srcset="assets/card-trainbase-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-trainbase-dark.svg"><img src="assets/card-trainbase-light.svg" alt="Trainbase. A marketplace for personal trainers in Poland, live on Android and iOS. Clients book and pay. Trainers get their schedule and weekly payouts. React Native · Expo · Hono · Cloudflare · PostgreSQL"></picture></a>
+  <a href="https://bfa.boats"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/card-bfa-narrow-dark.svg"><source media="(max-width: 700px)" srcset="assets/card-bfa-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-bfa-dark.svg"><img src="assets/card-bfa-light.svg" alt="BFA. A knowledge base for anglers, starting in Poland. My &quot;something BIG&quot; project, still in progress. React Native · Expo · Fastify · PostgreSQL"></picture></a>
+  <a href="https://github.com/TrueJacobG/full-agentic-workflow-framework"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/card-full-framework-narrow-dark.svg"><source media="(max-width: 700px)" srcset="assets/card-full-framework-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-full-framework-dark.svg"><img src="assets/card-full-framework-light.svg" alt="Full Framework. One workflow for Claude Code, Codex, GitHub Copilot and Antigravity. Permissions and private notes stay separate on each machine. Python · Markdown · macOS"></picture></a>
+</p>
 
 ## 🛠️ Also built
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="assets/chess-review.svg" width="40" alt="">
-      <h4><a href="https://chess.jakub.gradzewi.cz">Chess Review</a></h4>
-      <p>Game review for chess.com players, with Stockfish running in your browser. <a href="https://github.com/TrueJacobG/chess-review">Source</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <img src="assets/hidden-icons.svg" width="40" alt="">
-      <h4><a href="https://hiddenicons.jakub.gradzewi.cz">Hidden Icons</a></h4>
-      <p>A featherweight macOS menu bar declutterer. No permissions needed. <a href="https://github.com/TrueJacobG/hiddenicons">Source</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <img src="assets/emoji-picker.webp" width="40" alt="">
-      <h4><a href="https://emoji-picker.jakub.gradzewi.cz">Emoji Picker</a></h4>
-      <p>A SwiftUI replacement for the macOS emoji picker: press §, search, paste. <a href="https://github.com/TrueJacobG/emoji-picker">Source</a></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://chess.jakub.gradzewi.cz"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/card-chess-review-narrow-dark.svg"><source media="(max-width: 700px)" srcset="assets/card-chess-review-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-chess-review-dark.svg"><img src="assets/card-chess-review-light.svg" alt="Chess Review. Game review for chess.com players. Stockfish runs in your browser. TypeScript · React · Stockfish"></picture></a>
+  <a href="https://hiddenicons.jakub.gradzewi.cz"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/card-hidden-icons-narrow-dark.svg"><source media="(max-width: 700px)" srcset="assets/card-hidden-icons-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-hidden-icons-dark.svg"><img src="assets/card-hidden-icons-light.svg" alt="Hidden Icons. Hides menu bar icons on macOS. Small, and it asks for no permissions. Swift · AppKit"></picture></a>
+  <a href="https://emoji-picker.jakub.gradzewi.cz"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/card-emoji-picker-narrow-dark.svg"><source media="(max-width: 700px)" srcset="assets/card-emoji-picker-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/card-emoji-picker-dark.svg"><img src="assets/card-emoji-picker-light.svg" alt="Emoji Picker. Replaces the macOS emoji picker. Press §, search, paste. Swift · SwiftUI"></picture></a>
+</p>
+
+<p align="center"><sub>Source: <a href="https://github.com/TrueJacobG/chess-review">Chess Review</a> · <a href="https://github.com/TrueJacobG/hiddenicons">Hidden Icons</a> · <a href="https://github.com/TrueJacobG/emoji-picker">Emoji Picker</a></sub></p>
 
 ## 🤝 Open source
 
