@@ -8,7 +8,7 @@
   <a href="https://bsky.app/profile/truejacobg.bsky.social"><img src="https://img.shields.io/badge/Bluesky-Follow-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky"></a>
 </p>
 
-Hi, I'm Jakub 👋 a fullstack developer from Poland. I build products end to end: mobile apps, APIs, databases and the pipelines that ship them.
+Hi, I'm Jakub 👋 I'm a fullstack developer from Poland. I build products end to end: mobile apps, APIs, databases and the pipelines that ship them.
 
 ## 🧰 Stack
 
