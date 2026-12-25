@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 188" width="214" height="188" role="img" aria-label="Chess Review. Game review for chess.com players. Stockfish runs in your browser. TypeScript · React · Stockfish">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 188" width="214" height="188" role="img" aria-label="Chess Review. Stockfish goes through your chess.com games, right in your browser. TypeScript · React · Stockfish">
 <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
 <rect x="0.5" y="0.5" width="213" height="187" rx="14" fill="#ffffff" stroke="#e4e4e7"/>
 <image x="16" y="16" width="40" height="40" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHRpdGxlPmNoZXNzLXJldmlldzwvdGl0bGU+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiM0ZjQ2ZTUiLz4KICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTkgNTFoMjd2LTQuNWMwLTEuNS0uNi0yLjYtMS42LTMuNCAxLjMtNi4yLjQtMTIuOS0yLjYtMTguNi0yLjctNS4xLTcuMy04LjQtMTIuMy05LjRMMjcuNyAxMWwtMy4xIDUuNmMtMy40IDEuNi02IDQuNi03LjQgOC4ybC0yLjQgNmMtLjUgMS40LjQgMi44IDEuOSAyLjhoMy42YzEuNiAwIDMtLjYgNC4xLTEuN2wyLjctMi42Yy42IDIuNi0uNCA1LjMtMi42IDYuOS0zLjkgMi45LTYgNi43LTYuMSAxMS4xLS45LjgtMS40IDEuOS0xLjQgMy4yeiIvPgogIDxjaXJjbGUgY3g9IjI0LjYiIGN5PSIyMy42IiByPSIxLjkiIGZpbGw9IiM0ZjQ2ZTUiLz4KPC9zdmc+Cg=="/>
 <text x="16" y="82" font-size="18" font-weight="700" fill="#27272a">Chess Review</text>
 <text x="198" y="30" font-size="16" text-anchor="end" fill="#047857">↗</text>
-<text x="16" y="102" font-size="13" fill="#52525b">Game review for chess.com</text>
-<text x="16" y="122" font-size="13" fill="#52525b">players. Stockfish runs in</text>
+<text x="16" y="102" font-size="13" fill="#52525b">Stockfish goes through your</text>
+<text x="16" y="122" font-size="13" fill="#52525b">chess.com games, right in</text>
 <text x="16" y="142" font-size="13" fill="#52525b">your browser.</text>
 <text x="16" y="172" font-size="11" fill="#047857">TypeScript · React · Stockfish</text>
 </g>
