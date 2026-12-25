@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Mobile &amp; web: TypeScript, React, React Native, Expo, Next.js. Backend &amp; data: Java 21, Spring Boot, Hono, Fastify, PostgreSQL, MySQL. Delivery &amp; testing: Cloudflare Workers, Jenkins, JUnit, Cucumber">
+<g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="399" height="399" rx="14" fill="#ffffff" stroke="#e4e4e7"/>
+<text x="24" y="36" font-size="13" font-weight="700" letter-spacing="1.2" fill="#047857">MOBILE &amp; WEB</text>
+<rect x="24.5" y="48.5" width="112" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="39" y="70.4" font-size="15" font-weight="500" textLength="82" lengthAdjust="spacingAndGlyphs" fill="#27272a">TypeScript</text>
+<rect x="144.5" y="48.5" width="73" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="159" y="70.4" font-size="15" font-weight="500" textLength="43" lengthAdjust="spacingAndGlyphs" fill="#27272a">React</text>
+<rect x="225.5" y="48.5" width="125" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="240" y="70.4" font-size="15" font-weight="500" textLength="95" lengthAdjust="spacingAndGlyphs" fill="#27272a">React Native</text>
+<rect x="24.5" y="90.5" width="65" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="39" y="112.4" font-size="15" font-weight="500" textLength="35" lengthAdjust="spacingAndGlyphs" fill="#27272a">Expo</text>
+<rect x="97.5" y="90.5" width="82" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="112" y="112.4" font-size="15" font-weight="500" textLength="52" lengthAdjust="spacingAndGlyphs" fill="#27272a">Next.js</text>
+<path d="M24 133.5H376" stroke="#e4e4e7"/>
+<text x="24" y="162" font-size="13" font-weight="700" letter-spacing="1.2" fill="#047857">BACKEND &amp; DATA</text>
+<rect x="24.5" y="174.5" width="86" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="39" y="196.4" font-size="15" font-weight="500" textLength="56" lengthAdjust="spacingAndGlyphs" fill="#27272a">Java 21</text>
+<rect x="118.5" y="174.5" width="117" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="133" y="196.4" font-size="15" font-weight="500" textLength="87" lengthAdjust="spacingAndGlyphs" fill="#27272a">Spring Boot</text>
+<rect x="243.5" y="174.5" width="65" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="258" y="196.4" font-size="15" font-weight="500" textLength="35" lengthAdjust="spacingAndGlyphs" fill="#27272a">Hono</text>
+<rect x="24.5" y="216.5" width="86" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="39" y="238.4" font-size="15" font-weight="500" textLength="56" lengthAdjust="spacingAndGlyphs" fill="#27272a">Fastify</text>
+<rect x="118.5" y="216.5" width="119" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="133" y="238.4" font-size="15" font-weight="500" textLength="89" lengthAdjust="spacingAndGlyphs" fill="#27272a">PostgreSQL</text>
+<rect x="245.5" y="216.5" width="81" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="260" y="238.4" font-size="15" font-weight="500" textLength="51" lengthAdjust="spacingAndGlyphs" fill="#27272a">MySQL</text>
+<path d="M24 259.5H376" stroke="#e4e4e7"/>
+<text x="24" y="288" font-size="13" font-weight="700" letter-spacing="1.2" fill="#047857">DELIVERY &amp; TESTING</text>
+<rect x="24.5" y="300.5" width="174" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="39" y="322.4" font-size="15" font-weight="500" textLength="144" lengthAdjust="spacingAndGlyphs" fill="#27272a">Cloudflare Workers</text>
+<rect x="206.5" y="300.5" width="86" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="221" y="322.4" font-size="15" font-weight="500" textLength="56" lengthAdjust="spacingAndGlyphs" fill="#27272a">Jenkins</text>
+<rect x="300.5" y="300.5" width="71" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="315" y="322.4" font-size="15" font-weight="500" textLength="41" lengthAdjust="spacingAndGlyphs" fill="#27272a">JUnit</text>
+<rect x="24.5" y="342.5" width="102" height="34" rx="17.0" fill="#f4f4f5" stroke="#e4e4e7"/><text x="39" y="364.4" font-size="15" font-weight="500" textLength="72" lengthAdjust="spacingAndGlyphs" fill="#27272a">Cucumber</text>
+</g>
+</svg>
