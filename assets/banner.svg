@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t">
+  <title id="t">Jakub Gradzewicz, Fullstack Developer, TypeScript and Java</title>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card">
+      <rect width="1200" height="300" rx="24"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="#09090b"/>
+    <circle cx="1040" cy="40" r="300" fill="url(#glow)"/>
+    <circle cx="120" cy="300" r="240" fill="url(#glow)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="23.5" fill="none" stroke="#27272a"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="128" font-size="72" font-weight="700" fill="#fafafa">Jakub Gradzewicz</text>
+    <text x="600" y="190" font-size="34" font-weight="600" fill="url(#accent)">Fullstack Developer · TypeScript &amp; Java</text>
+    <text x="600" y="246" font-size="24" fill="#a1a1aa">Mobile apps · APIs · Databases · Delivery pipelines</text>
+  </g>
+</svg>
