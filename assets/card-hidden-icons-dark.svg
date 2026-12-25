@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 188" width="214" height="188" role="img" aria-label="Hidden Icons. Hides menu bar icons on macOS. Small, and it asks for no permissions. Swift · AppKit">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 188" width="214" height="188" role="img" aria-label="Hidden Icons. Hides your menu bar icons on macOS. Tiny, and it asks for no permissions. Swift · AppKit">
 <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
 <rect x="0.5" y="0.5" width="213" height="187" rx="14" fill="#09090b" stroke="#27272a"/>
 <image x="16" y="16" width="40" height="40" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMDAgMTAwJz48cmVjdCB3aWR0aD0nMTAwJyBoZWlnaHQ9JzEwMCcgcng9JzIyJyBmaWxsPScjMGQxMjEwJy8+PHBhdGggZD0nTTU2IDMwIDM4IDUwIDU2IDcwJyBmaWxsPSdub25lJyBzdHJva2U9JyNmZmYnIHN0cm9rZS13aWR0aD0nOScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PGxpbmUgeDE9JzcxJyB5MT0nMzInIHgyPSc3MScgeTI9JzY4JyBzdHJva2U9JyNmZmYnIHN0cm9rZS1vcGFjaXR5PScuNDUnIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PC9zdmc+Cg=="/>
 <text x="16" y="82" font-size="18" font-weight="700" fill="#e4e4e7">Hidden Icons</text>
 <text x="198" y="30" font-size="16" text-anchor="end" fill="#34d399">↗</text>
-<text x="16" y="102" font-size="13" fill="#a1a1aa">Hides menu bar icons on</text>
-<text x="16" y="122" font-size="13" fill="#a1a1aa">macOS. Small, and it asks</text>
+<text x="16" y="102" font-size="13" fill="#a1a1aa">Hides your menu bar icons</text>
+<text x="16" y="122" font-size="13" fill="#a1a1aa">on macOS. Tiny, and it asks</text>
 <text x="16" y="142" font-size="13" fill="#a1a1aa">for no permissions.</text>
 <text x="16" y="172" font-size="11" fill="#34d399">Swift · AppKit</text>
 </g>

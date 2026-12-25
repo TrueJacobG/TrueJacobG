@@ -1,16 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 266" width="214" height="266" role="img" aria-label="Trainbase. A marketplace for personal trainers in Poland, live on Android and iOS. Clients book and pay. Trainers get their schedule and weekly payouts. React Native · Expo · Hono · Cloudflare · PostgreSQL">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 246" width="214" height="246" role="img" aria-label="Trainbase. Find a personal trainer in Poland, book and pay. Trainers get their schedule and weekly payouts. Live on Android and iOS. React Native · Expo · Hono · Cloudflare · PostgreSQL">
 <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
-<rect x="0.5" y="0.5" width="213" height="265" rx="14" fill="#09090b" stroke="#27272a"/>
+<rect x="0.5" y="0.5" width="213" height="245" rx="14" fill="#09090b" stroke="#27272a"/>
 <image x="16" y="16" width="40" height="40" href="data:image/webp;base64,UklGRoYGAABXRUJQVlA4WAoAAAAQAAAAdwAAdwAAQUxQSFMBAAABgF1te9rmD3sE+87ZgS5by1mGpuA1ytwdwltQmcJwKSnYkL8yRMQE0IJ2zYzuFe870kpF9760F2WanVbpzeQbXFoyb+TS3qV5Agd9aenDy4B7KUq6Ji2/mlKWwAoSYpktYgvVBQZRMxeINiTMRsz2GqMhgTZDr2B1CbXG5iglgUWWlBmetISbcE8Fa3iq/qkzCfiEiLwDRAOd7GkJOWnX8piyqtnA9GJEOSYe2Zegd0qoCveobnuoOhwVl//+//f/F2yOivdQde5R3ZZQFfZQ7UQ5Jh5mDUwvhpbHlFXtaUxJO+kDRAOdiE4RHRERBap4Kr4pTwpP3D1FSlFgEUWFZhs1LDVG87cbSF5Mem2kgaMRoddv1QQGUWW0qJHHUGK0uJKsWF8lrtAy3b6DvrUNL/1uWraeyr5wa+LP2aROq7SrRmS3cNcRViK6d4WdiKHaaUEAVlA4IAwFAABQHACdASp4AHgAPjEYi0OiIaESTVRwIAMEsobdct2d3hX/xPm0V1/GbgCa3sH/O/l3/dO2F5gHOR8wHnI+lv0AP1H61j0D/279Nb9bPhJ/br9wPaXu8v8BydMnghr/Bf0D8Jf2A0SjfTYAaQLxV9GX/D9Uvtm9u/05/3PcK/WTq9DATjSnLZvAjcjK2lCUABgxbIM5rS3rlKFQYtiM4ZJZuJfJ5qF8ZwRK8sZX8gGcOh+xUkzlJaqax7W2jem2QUtWA9T+i7+fa/nkzJ0ZKCKo3OpeYm5DLjmgliVqdckRhRGl+Eze/hPZIJtQAP7+N8PwMiJGXNTYblmuXPX0YgonGZfl6WWBwvGLw9olUXvM068Kw35qAayEgHjQi0T0PBKGBLdtNlA5oVOLueAlQy/tF3sTtFTpH7xUXfwPE4WxKsahoBQk/QUVjebtnFxwUEL/pGNUuXn3SLBU+OMeE29S0HJUQESYADSfK/2Se2E7btn3W342Q6f71plfMdN/w3ai1iyaY7cI/qunT/w8xT9DxjSytLgp/+v+V/kf+cK1tsOUii0BxE1XA1Z8TqyfOe99bHRutCrA6w7/5tjIKCiESYB8w4SUo0AAI5KwxapcYx0qNgG6FZrpc/TDKokGrKrJGW0Cuj+0JVPp2ujjBQHoYjZu6vEIdsVGzKG0Dv/3obf7KfyH8mhPhMUHpPWRMs/dfFWYt53oDUzYJfihmv9KHhmwL87EPxS2PQJOtrJOLBazlmSr8dzYG49x/pmJiC/2vP9QIB+9BPbp7TI1sVagr8AtcaHkh1jiNrsVybXr58uv0ZQ57e7iA+Z4mjKu+81iPSavEYAb7zzkBBKlJ5a1AbeHaGjMu1i8U7Dhjn+rSD/1Jb/SqIdbmPoYbmX+RU/qG6HvqC9+DTJ4WGtsyvLI/1J0oo9iaREEKE2rVSU0Z46+msrvUz6GYY3LO8SG5968RsoFJBo+ye+M3AFRqk0AdtETAcVzXG1qDs9MBCXVzEfA200Mq42F3f0HBfz4z5aEn2jNPGPDn2vywsbFdvCYhXTgW029whr8J+jviHmTIXPlrKgAhOeD3FfgtUPPyjMQGGurFp5i0Oi4hoKAfIpeZViMpBh40k8svwbEBe9D+MzP+bclJnZ+v8WBz3oZaf+K8L0E7SoGXBedAiXdJ4v45w7/16jCc0o8BWQjKh1z1dejK44ZrHlq6qi2qWtnRQmiHrmEzyYcz/enPJumXnHvzmxG74C/pKEHj0kpBN/Xc2Z/DO6+JCluAl5L3elYyOrVJxGwVbHPfXqknwTVn/nGZVPYNsYi46vGArrVkn3LTFgLbJubtFzAQB7gnVqhovE8IWuScy9VeaU0DRoLFgE6j/BL0PS7tAjvxbrQ1TOPoU90PyE+QtE4aSvcAdPDji6rpYlFxeQdGeSAav3oaZ5UnORfx/XmBSwxmh/Iv3lu8ujlT45+P5+ZBbp2EfZNZugkXUSrDxL2M4hcb+jAPwwVQDkgYPgd9/YqAyeczEOPPHbPveU8jfv9Fn1zTFb9PhAuOyfwpz4QtiDFxfOX8dLcGJybu5zQ1AAB8d8jtc0S5uTzChic+nRh1JABDnOmLjFOjzudzJKaMS9jQHa/wJO7ugIm1edDrnorQ611aPQ3ficl6RAgpE+JE88UbS/wXowE3wzUQigDJGUYHoznta6vzCcvPJzTDqK8mOywt4rUTsvPAw1Ap2oxiMgAAA=="/>
 <text x="16" y="82" font-size="18" font-weight="700" fill="#e4e4e7">Trainbase</text>
 <text x="198" y="30" font-size="16" text-anchor="end" fill="#34d399">↗</text>
-<text x="16" y="102" font-size="13" fill="#a1a1aa">A marketplace for personal</text>
-<text x="16" y="122" font-size="13" fill="#a1a1aa">trainers in Poland, live on</text>
-<text x="16" y="142" font-size="13" fill="#a1a1aa">Android and iOS. Clients</text>
-<text x="16" y="162" font-size="13" fill="#a1a1aa">book and pay. Trainers get</text>
-<text x="16" y="182" font-size="13" fill="#a1a1aa">their schedule and weekly</text>
-<text x="16" y="202" font-size="13" fill="#a1a1aa">payouts.</text>
-<text x="16" y="232" font-size="11" fill="#34d399">React Native · Expo · Hono ·</text>
-<text x="16" y="250" font-size="11" fill="#34d399">Cloudflare · PostgreSQL</text>
+<text x="16" y="102" font-size="13" fill="#a1a1aa">Find a personal trainer in</text>
+<text x="16" y="122" font-size="13" fill="#a1a1aa">Poland, book and pay.</text>
+<text x="16" y="142" font-size="13" fill="#a1a1aa">Trainers get their schedule</text>
+<text x="16" y="162" font-size="13" fill="#a1a1aa">and weekly payouts. Live on</text>
+<text x="16" y="182" font-size="13" fill="#a1a1aa">Android and iOS.</text>
+<text x="16" y="212" font-size="11" fill="#34d399">React Native · Expo · Hono ·</text>
+<text x="16" y="230" font-size="11" fill="#34d399">Cloudflare · PostgreSQL</text>
 </g>
 </svg>

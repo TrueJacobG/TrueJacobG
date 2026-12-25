@@ -23,26 +23,26 @@ LINKS = ["Portfolio", "LinkedIn", "Bluesky"]
 CARDS = [
     [
         ("trainbase", "trainbase.webp", "Trainbase",
-         "A marketplace for personal trainers in Poland, live on Android and iOS. "
-         "Clients book and pay. Trainers get their schedule and weekly payouts.",
+         "Find a personal trainer in Poland, book and pay. "
+         "Trainers get their schedule and weekly payouts. Live on Android and iOS.",
          "React Native · Expo · Hono · Cloudflare · PostgreSQL"),
         ("bfa", "bfa.webp", "BFA",
-         "A knowledge base for anglers, starting in Poland. My \"something BIG\" project, still in progress.",
+         "A fishing logbook for trips, catches, tackle and stats to share with friends. My \"something BIG\" project.",
          "React Native · Expo · Fastify · PostgreSQL"),
         ("full-framework", "ff.svg", "Full Framework",
          "One workflow for Claude Code, Codex, GitHub Copilot and Antigravity. "
-         "Permissions and private notes stay separate on each machine.",
+         "Each Mac keeps its own permissions and notes.",
          "Python · Markdown · macOS"),
     ],
     [
         ("chess-review", "chess-review.svg", "Chess Review",
-         "Game review for chess.com players. Stockfish runs in your browser.",
+         "Stockfish goes through your chess.com games, right in your browser.",
          "TypeScript · React · Stockfish"),
         ("hidden-icons", "hidden-icons.svg", "Hidden Icons",
-         "Hides menu bar icons on macOS. Small, and it asks for no permissions.",
+         "Hides your menu bar icons on macOS. Tiny, and it asks for no permissions.",
          "Swift · AppKit"),
         ("emoji-picker", "emoji-picker.webp", "Emoji Picker",
-         "Replaces the macOS emoji picker. Press §, search, paste.",
+         "My own macOS emoji picker. Press §, search, paste.",
          "Swift · SwiftUI"),
     ],
 ]
